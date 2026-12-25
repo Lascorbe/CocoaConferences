@@ -48,6 +48,9 @@
   start: 2027-05-10
   end: 2027-05-12
   cocoa-only: true
+  cfp:
+    link: https://ioskonf.mk/submit-talk
+    deadline: 2027-01-31
 
 - name: Appdevcon
   link: https://appdevcon.nl
@@ -78,6 +81,9 @@
   end: 2027-09-09
   location: 🇬🇧 Aberystwyth, UK
   cocoa-only: true
+  cfp:
+    link: https://iosdevuk.com/
+    deadline: 2027-01-29
 
 - name: ARCtic Conference
   link: https://arcticonference.com
